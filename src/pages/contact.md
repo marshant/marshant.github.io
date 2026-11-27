@@ -20,12 +20,6 @@ I joined Mastodon as part of an early Twitter exodous but am really enjoying the
 
 Send me a message or view my work profile on LinkedIn.
 
-# Twitter
-
-<https://twitter.com/dnwood>
-
-I mostly don’t use Twitter these days but I still get notifications if you tag me. If it’s your preferred social media, you can still contact me there.
-
 # Speak to Me
 
 In pre-pandemic times, I attended a number of different events in Scotland, including Edinburgh Linux Users Group, Falkirk Linux Users Group, Edinburgh Tech MeetUp, and ISTC East of Scotland Area Group.
