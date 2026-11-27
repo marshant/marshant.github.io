@@ -5,7 +5,7 @@ layout: layouts/page.njk
 ---
 
 <p>I love to learn about new and complex systems and craft language into concise, informative copy, perfectly tailored to inform and educate the relevant audiences. I have evangelised about the benefits of technical authors at a number of software industry events.</p>
-<p>With over ten years’ experience in software technical writing, I am familiar with a variety of authoring tools, from manual markup with LaTeX and DocBook XML to full authoring suits such as MadCap Flare and FrameMaker.</p>
+<p>With over ten years’ experience in software technical writing, I am familiar with a variety of authoring tools, from manual markup with LaTeX and DocBook XML to full authoring suites such as MadCap Flare and FrameMaker.</p>
 <p>Every team I have worked on has had different dynamics, processes, tools, style guides, and audience requirements. I am very flexible and am trusted to deliver quality documentation on schedule, whether that be a tight deadline or a long-term project.</p>
 <p>My many years of experience, combined with my love of teaching, means I have also become a mentor to many new writers.</p>
 <p>If you are looking for a formal CV, email me at <em>denise (at) denisemarshall.co.uk</em> </p>
