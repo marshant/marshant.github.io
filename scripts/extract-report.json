@@ -1,0 +1,404 @@
+{
+  "missing_assets": {
+    "/wp-content/uploads/2009/09/dice_monster.JPG": [
+      "/2009/08/sewing/"
+    ],
+    "/wp-content/uploads/2009/10/LaTeX_CompSoc.zip": [
+      "/portfolio/presentations/"
+    ],
+    "/wp-content/uploads/2009/10/nieceOnGir_remix.jpg": [
+      "/2009/10/a-bit-o-drawing/"
+    ],
+    "/wp-content/uploads/2009/12/nicolson_at_night.JPG": [
+      "/2009/12/tis-the-season/"
+    ],
+    "/wp-content/uploads/2010/01/techwriting_wnpresentation.pdf": [
+      "/2013/09/documentation-for-dev/"
+    ],
+    "/wp-content/uploads/2010/02/runningamber_reduced.jpg": [
+      "/2010/02/running_amber/"
+    ],
+    "/wp-content/uploads/2012/02/scotwed-194x300.png": [
+      "/2012/02/inkscape-and-scalable-vector-graphics/"
+    ],
+    "/wp-content/uploads/2012/02/scotwed_dress_handles.png": [
+      "/2012/02/inkscape-and-scalable-vector-graphics/"
+    ],
+    "/wp-content/uploads/2012/02/scotwed_sketch.png": [
+      "/2012/02/inkscape-and-scalable-vector-graphics/"
+    ],
+    "/wp-content/uploads/2023/02/3di-logo-horz-960x192-1.png": [
+      "/portfolio/curriculum-vitae/"
+    ],
+    "/wp-content/uploads/2023/02/NCR-Logo-2048x583-1-1024x292.png": [
+      "/portfolio/curriculum-vitae/"
+    ],
+    "/wp-content/uploads/2023/02/TRCC.png": [
+      "/education/"
+    ],
+    "/wp-content/uploads/2023/02/The_Scout_Association_logo_2018.svg_.png": [
+      "/education/"
+    ],
+    "/wp-content/uploads/2023/02/autonomy-logo.jpg": [
+      "/portfolio/curriculum-vitae/"
+    ],
+    "/wp-content/uploads/2023/02/avaloq-min-2.png": [
+      "/education/"
+    ],
+    "/wp-content/uploads/2023/02/avaloq-min.png": [
+      "/portfolio/curriculum-vitae/"
+    ],
+    "/wp-content/uploads/2023/02/beitbros.jpg": [
+      "/portfolio/curriculum-vitae/"
+    ],
+    "/wp-content/uploads/2023/02/herbs-685x1024.jpg": [
+      "/portfolio/curriculum-vitae/"
+    ],
+    "/wp-content/uploads/2023/02/podfather.jpg": [
+      "/portfolio/curriculum-vitae/"
+    ],
+    "/wp-content/uploads/2023/02/redcross.png": [
+      "/education/"
+    ],
+    "/wp-content/uploads/2023/02/rzss-edinburgh-zoo.png": [
+      "/portfolio/curriculum-vitae/"
+    ],
+    "/wp-content/uploads/2023/02/uoe-1.png": [
+      "/education/"
+    ],
+    "/wp-content/uploads/2023/02/uoe.png": [
+      "/portfolio/curriculum-vitae/"
+    ]
+  },
+  "posts": [
+    {
+      "url": "/2009/08/a-break-in-edinburgh/",
+      "title": "A Break in Edinburgh",
+      "format": "markdown",
+      "comments": 0
+    },
+    {
+      "url": "/2009/08/sewing/",
+      "title": "Sewing",
+      "format": "markdown",
+      "comments": 1
+    },
+    {
+      "url": "/2009/10/a-bit-o-drawing/",
+      "title": "My new digitiser tablet",
+      "format": "markdown",
+      "comments": 3
+    },
+    {
+      "url": "/2009/12/tis-the-season/",
+      "title": "‘Tis The Season…",
+      "format": "markdown",
+      "comments": 0
+    },
+    {
+      "url": "/2010/02/running_amber/",
+      "title": "Graffiti?",
+      "format": "markdown",
+      "comments": 0
+    },
+    {
+      "url": "/2011/10/hp-touchpad-with-webos/",
+      "title": "HP Touchpad with WebOS",
+      "format": "markdown",
+      "comments": 0
+    },
+    {
+      "url": "/2011/10/language-log-name-check/",
+      "title": "Language Log Name Check",
+      "format": "markdown",
+      "comments": 1
+    },
+    {
+      "url": "/2011/10/writing-tools/",
+      "title": "Writing Tools",
+      "format": "markdown",
+      "comments": 2
+    },
+    {
+      "url": "/2011/11/the-tivo/",
+      "title": "The TiVo!",
+      "format": "markdown",
+      "comments": 0
+    },
+    {
+      "url": "/2011/12/open-source-documentation/",
+      "title": "Open Source Orientation",
+      "format": "markdown",
+      "comments": 1
+    },
+    {
+      "url": "/2012/01/464/",
+      "title": "“Sounds like you need a writer.”",
+      "format": "markdown",
+      "comments": 1
+    },
+    {
+      "url": "/2012/02/dos-and-donts-or-dos-and-donts/",
+      "title": "“DOs and DON’Ts” or “Do’s and Don’ts”?",
+      "format": "html",
+      "comments": 2
+    },
+    {
+      "url": "/2012/02/inkscape-and-scalable-vector-graphics/",
+      "title": "Inkscape and Scalable Vector Graphics",
+      "format": "markdown",
+      "comments": 2
+    },
+    {
+      "url": "/2012/03/digital-weddings/",
+      "title": "Digital Weddings",
+      "format": "markdown",
+      "comments": 0
+    },
+    {
+      "url": "/2013/02/cyclist-labellin/",
+      "title": "Cyclist Labelling",
+      "format": "markdown",
+      "comments": 5
+    },
+    {
+      "url": "/2013/04/nhs-hack-scotland/",
+      "title": "NHS Hack Scotland",
+      "format": "markdown",
+      "comments": 0
+    },
+    {
+      "url": "/2013/05/bicycle-helmets/",
+      "title": "Bicycle Helmets",
+      "format": "markdown",
+      "comments": 1
+    },
+    {
+      "url": "/2013/05/pedal-on-parliament-2-musings/",
+      "title": "Pedal on Parliament 2 Musings",
+      "format": "markdown",
+      "comments": 0
+    },
+    {
+      "url": "/2013/09/documentation-for-dev/",
+      "title": "The Techaddicted Guide to Documentation",
+      "format": "markdown",
+      "comments": 0
+    },
+    {
+      "url": "/2013/11/burley-travoy-pack-mule/",
+      "title": "Burley Travoy Pack Mule",
+      "format": "html",
+      "comments": 0
+    },
+    {
+      "url": "/2013/11/nanowrimo-2013/",
+      "title": "NaNoWriMo 2013",
+      "format": "markdown",
+      "comments": 0
+    },
+    {
+      "url": "/2013/12/reaching-out/",
+      "title": "Reaching out",
+      "format": "markdown",
+      "comments": 0
+    },
+    {
+      "url": "/2014/04/the-alternative-dawn-alarm/",
+      "title": "The Alternative Dawn Alarm",
+      "format": "html",
+      "comments": 0
+    },
+    {
+      "url": "/2014/04/why-i-pedalled-on-parliament/",
+      "title": "Why I Pedalled on Parliament",
+      "format": "markdown",
+      "comments": 0
+    },
+    {
+      "url": "/2014/07/waverley-fortress-whinge/",
+      "title": "Waverley Fortress Whinge",
+      "format": "markdown",
+      "comments": 0
+    },
+    {
+      "url": "/2015/02/a-pedestrian-for-pedal-on-parliament/",
+      "title": "A Pedestrian for Pedal on Parliament",
+      "format": "markdown",
+      "comments": 0
+    },
+    {
+      "url": "/2015/03/feminism-in-technology-and-cycling/",
+      "title": "Feminism in Technology and Cycling",
+      "format": "markdown",
+      "comments": 0
+    },
+    {
+      "url": "/2015/07/i-want-to-ride-my-bicycle-a-personal-history/",
+      "title": "I want to ride my bicycle: A personal history",
+      "format": "html",
+      "comments": 0
+    },
+    {
+      "url": "/2019/03/hello-again-2019/",
+      "title": "A tentative return to blogging",
+      "format": "markdown",
+      "comments": 0
+    },
+    {
+      "url": "/2019/04/time-flies-when-youre-having-kids/",
+      "title": "Time Flies when you’re having…. kids",
+      "format": "markdown",
+      "comments": 0
+    },
+    {
+      "url": "/2019/04/zero-waste-aspirations/",
+      "title": "Zero Waste Aspirations",
+      "format": "markdown",
+      "comments": 1
+    },
+    {
+      "url": "/2019/05/803/",
+      "title": "Let me talk to you about entitlement",
+      "format": "markdown",
+      "comments": 0
+    },
+    {
+      "url": "/2019/07/consciously-tidying/",
+      "title": "Consciously Tidying",
+      "format": "markdown",
+      "comments": 0
+    },
+    {
+      "url": "/2019/08/estimated-time-of-arrival/",
+      "title": "Estimated time of arrival",
+      "format": "markdown",
+      "comments": 0
+    },
+    {
+      "url": "/2019/08/irs-affiliatelinks/",
+      "title": "The long arm of the IRS",
+      "format": "markdown",
+      "comments": 0
+    },
+    {
+      "url": "/2019/08/slow-fashion/",
+      "title": "Slow Fashion",
+      "format": "markdown",
+      "comments": 0
+    },
+    {
+      "url": "/2019/09/the-world-is-on-fire/",
+      "title": "THE WORLD IS ON FIRE",
+      "format": "markdown",
+      "comments": 0
+    },
+    {
+      "url": "/2019/10/adhd/",
+      "title": "I am ADHD",
+      "format": "markdown",
+      "comments": 0
+    },
+    {
+      "url": "/2020/12/prioritisation-with-adhd-and-the-eisenhower-method/",
+      "title": "Prioritisation with ADHD  and the Eisenhower Method",
+      "format": "html",
+      "comments": 0
+    },
+    {
+      "url": "/2021/02/agilehome/",
+      "title": "Agile@Home",
+      "format": "markdown",
+      "comments": 0
+    },
+    {
+      "url": "/2021/02/denise-user-guide-tldr-edition/",
+      "title": "Denise User Guide (TL;DR Edition)",
+      "format": "markdown",
+      "comments": 0
+    },
+    {
+      "url": "/2021/03/a-quaker-journey/",
+      "title": "A Quaker Journey",
+      "format": "markdown",
+      "comments": 0
+    },
+    {
+      "url": "/2021/05/a-job-worth-doing/",
+      "title": "A job worth doing",
+      "format": "markdown",
+      "comments": 0
+    },
+    {
+      "url": "/2022/08/the-long-game/",
+      "title": "The long game",
+      "format": "markdown",
+      "comments": 0
+    },
+    {
+      "url": "/2023/07/do-you-need-a-technical-author/",
+      "title": "Do you need a technical author?",
+      "format": "html",
+      "comments": 0
+    },
+    {
+      "url": "/2024/03/adhd-parenting/",
+      "title": "ADHD Parenting",
+      "format": "markdown",
+      "comments": 0
+    }
+  ],
+  "pages": [
+    {
+      "url": "/",
+      "title": "Welcome",
+      "format": "markdown"
+    },
+    {
+      "url": "/portfolio/",
+      "title": "Portfolio",
+      "format": "html"
+    },
+    {
+      "url": "/portfolio/curriculum-vitae/",
+      "title": "Work",
+      "format": "html"
+    },
+    {
+      "url": "/portfolio/documentation/",
+      "title": "Documentation",
+      "format": "markdown"
+    },
+    {
+      "url": "/portfolio/presentations/",
+      "title": "Presentations",
+      "format": "markdown"
+    },
+    {
+      "url": "/portfolio/publicity/",
+      "title": "Marketing and Publicity",
+      "format": "markdown"
+    },
+    {
+      "url": "/education/",
+      "title": "Education",
+      "format": "html"
+    },
+    {
+      "url": "/contact/",
+      "title": "Contact",
+      "format": "markdown"
+    }
+  ],
+  "html_bodies": [
+    "/2012/02/dos-and-donts-or-dos-and-donts/",
+    "/2013/11/burley-travoy-pack-mule/",
+    "/2014/04/the-alternative-dawn-alarm/",
+    "/2015/07/i-want-to-ride-my-bicycle-a-personal-history/",
+    "/2020/12/prioritisation-with-adhd-and-the-eisenhower-method/",
+    "/2023/07/do-you-need-a-technical-author/"
+  ],
+  "untitled": [
+    "/2019/05/803/"
+  ]
+}

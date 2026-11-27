@@ -1,0 +1,12 @@
+---
+layout: layouts/base.njk
+pagination:
+  data: collections.categoryList
+  size: 1
+  alias: term
+permalink: "/category/{{ term.slug }}/"
+eleventyComputed:
+  title: "{{ term.slug | termName('category', terms) }}"
+---
+<header class="archive-header"><h1 class="entry-title">Category: {{ term.slug | termName("category", terms) }}</h1></header>
+<div class="entry">{% set postlist = term.posts %}{% include "postlist.njk" %}</div>

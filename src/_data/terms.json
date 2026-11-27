@@ -1,0 +1,24 @@
+{
+  "category": {
+    "bicycle": "Bicycle",
+    "latex": "LaTeX",
+    "linguistics": "Linguistics",
+    "linux": "Linux",
+    "open-source": "Open Source",
+    "parenting": "Parenting",
+    "photography": "Photography",
+    "stoicism": "Stoicism",
+    "technical-writing": "Technical Writing",
+    "uncategorized": "Uncategorized",
+    "webos": "WebOS",
+    "zero-waste": "Zero Waste"
+  },
+  "tag": {
+    "adhd": "ADHD",
+    "art": "art",
+    "inkscape": "Inkscape",
+    "linkedin": "linkedin",
+    "sewing": "sewing",
+    "wacom": "wacom"
+  }
+}

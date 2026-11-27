@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="{{ site.language }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if title and page.url != "/" %}{{ title }} – {% endif %}{{ site.title }}{% if page.url == "/" %} – {{ site.description }}{% endif %}</title>
+  <meta name="description" content="{{ description or site.description }}">
+  <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  <link rel="alternate" type="application/rss+xml" title="{{ site.title }}" href="/feed.xml">
+  <link rel="icon" href="/wp-content/uploads/2023/04/cropped-justballoon_colour-32x32.png" sizes="32x32">
+  <link rel="icon" href="/wp-content/uploads/2023/04/cropped-justballoon_colour-192x192.png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/wp-content/uploads/2023/04/cropped-justballoon_colour-180x180.png">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="site-branding">
+      <p class="site-title"><a href="/" rel="home">{{ site.title }}</a></p>
+      <p class="site-description">{{ site.description }}</p>
+    </div>
+    <nav class="main-navigation" aria-label="Main">
+      <ul>
+        {%- for item in site.nav %}
+        <li><a href="{{ item.url }}"{% if page.url.startsWith(item.url) or (item.url == "/blog/" and permalink and permalink.match("^/[0-9]{4}/")) %} aria-current="page"{% endif %}>{{ item.text }}</a></li>
+        {%- endfor %}
+      </ul>
+    </nav>
+  </header>
+
+  <main id="content" class="site-content">
+    {{ content | safe }}
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy;{{ "" | year }} {{ site.author }} · <a href="/feed.xml">RSS feed</a></p>
+  </footer>
+</body>
+</html>

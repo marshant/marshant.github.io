@@ -1,0 +1,13 @@
+{
+  "title": "Denise Marshall",
+  "description": "(AKA Duck) Senior Technical Author",
+  "url": "https://www.techaddiction.co.uk",
+  "author": "Denise Marshall",
+  "language": "en-GB",
+  "nav": [
+    { "text": "Work", "url": "/portfolio/curriculum-vitae/" },
+    { "text": "Education", "url": "/education/" },
+    { "text": "Blog", "url": "/blog/" },
+    { "text": "Contact", "url": "/contact/" }
+  ]
+}

@@ -1,0 +1,48 @@
+---
+layout: layouts/base.njk
+---
+{%- set postIndex = -1 %}
+{%- for p in collections.posts %}{% if p.url == page.url %}{% set postIndex = loop.index0 %}{% endif %}{% endfor %}
+<article class="entry">
+  <header class="entry-header">
+    <h1 class="entry-title">{{ title }}</h1>
+    <p class="entry-meta">Posted on <time datetime="{{ page.date | isoDate }}">{{ page.date | readableDate }}</time></p>
+  </header>
+
+  <div class="entry-content">
+    {{ content | safe }}
+  </div>
+
+  <footer class="entry-footer">
+    <span class="cat-links">Archived:
+      {%- for c in categories %} <a href="/category/{{ c }}/">{{ c | termName("category", terms) }}</a>{% if not loop.last %},{% endif %}{% endfor %}
+    </span>
+    {%- if postTags %}
+    <span class="tag-links">Tagged:
+      {%- for t in postTags %} <a href="/tag/{{ t }}/">{{ t | termName("tag", terms) }}</a>{% if not loop.last %},{% endif %}{% endfor %}
+    </span>
+    {%- endif %}
+  </footer>
+</article>
+
+{%- if archivedComments %}
+<section class="comments" aria-labelledby="comments-title">
+  <h2 id="comments-title">{{ archivedComments.length }} archived comment{% if archivedComments.length != 1 %}s{% endif %}</h2>
+  <ol class="comment-list">
+    {%- for c in archivedComments %}
+    <li class="comment depth-{{ c.depth }}">
+      <p class="comment-meta"><b>{{ c.author }}</b>{% if c.date %} · <time datetime="{{ c.date }}">{{ c.date | readableDateTime }}</time>{% endif %}</p>
+      <div class="comment-content">{{ c.content | safe }}</div>
+    </li>
+    {%- endfor %}
+  </ol>
+  <p class="no-comments">Comments are closed.</p>
+</section>
+{%- endif %}
+
+<nav class="post-navigation" aria-label="Posts">
+  {%- set older = collections.posts[postIndex - 1] if postIndex > 0 else null %}
+  {%- set newer = collections.posts[postIndex + 1] %}
+  <div class="nav-previous">{% if older %}<a href="{{ older.url }}" rel="prev"><span class="meta-nav">Previous post</span><br>{{ older.data.title }}</a>{% endif %}</div>
+  <div class="nav-next">{% if newer %}<a href="{{ newer.url }}" rel="next"><span class="meta-nav">Next post</span><br>{{ newer.data.title }}</a>{% endif %}</div>
+</nav>

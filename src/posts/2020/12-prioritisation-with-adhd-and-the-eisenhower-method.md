@@ -1,0 +1,18 @@
+---
+title: Prioritisation with ADHD  and the Eisenhower Method
+date: '2020-12-18T21:06:08+00:00'
+permalink: /2020/12/prioritisation-with-adhd-and-the-eisenhower-method/
+categories:
+- uncategorized
+---
+
+<p>I was on Twitter the other day and happened upon a conversation about the <a href="https://en.wikipedia.org/wiki/Time_management#The_Eisenhower_Method" rel="noreferrer noopener" target="_blank">Eisenhower Method</a>.  </p>
+<figure class="wp-block-embed is-type-rich is-provider-twitter wp-block-embed-twitter"><div class="wp-block-embed__wrapper">
+<blockquote class="twitter-tweet" data-dnt="true" data-width="550"><p dir="ltr" lang="en">ADHDers! Have you heard of the Eisenhower Matrix? This might be useful for those of us who always have ‘a sense of urgency’. I always think I need to do things immediately and that’s why I get overwhelmed and stressed. Sharing incase of interest <a href="https://t.co/ZUcRbu8DiG">pic.twitter.com/ZUcRbu8DiG</a></p>— Rach with #ADHD (@AdultingADHD) <a href="https://twitter.com/AdultingADHD/status/1339274266563457032?ref_src=twsrc%5Etfw">December 16, 2020</a></blockquote>
+</div></figure>
+<p>I had, in fact, heard of the Eisenhower Matrix before and had used it at many points over the years, often during planning meetings with colleagues. The fact that I was doing this with colleagues helped me immensely because I really struggled to categorise Urgent-Important and Urgent-NotImportant — I often couldn’t see past the urgency. </p>
+<p>It was one particularly wonderful colleague I had who really helped me make the connection between Important and Not-Important as it related to urgency by verbalising “if it doesn’t help you work towards your goals, it’s not important. You need to prioritise your goals, first, before you can compare the importance of things.” </p>
+<p>Until that comment, I’d been trying to order my tasks by Urgency-then-Priority rather than by Priority-then-Urgency. And it’s not uncommon for everything to be urgent to me because of the <a data-id="823" data-type="post" href="/2019/10/adhd/">previously aforementioned</a> “everything is either Now or Not-Now”” time sense of ADHD. And, when everything is Urgent, I would forget about the priority in my panic and end up tackling urgent tasks in the order of whatever looked the most interesting. Needless to say, occasionally some more-important things would get missed due to time constraints.</p>
+<p>Actually, that’s why my colleague highlighted the goals to me — our team were in an agile retrospective and we were all very candid about what we were struggling with and what we saw each other struggling with. I said I was struggling with prioritisation so we all talked through what we thought the priorities were and why we thought that. The comment came out of that really productive conversation.</p>
+<p>Since then, I’ve started writing out, in my bullet journal, the “Quarterly Goals” that our team agree to ensure that we are all on the same page when it comes to prioritising work. We then have sprint planning wherein we prioritise the work for the next two weeks based on those quarterly goals, the capacity for the next sprint, the urgency of goal-related work versus support tasks that have arisen, et cetera. For awhile I was working scrumban and relied heavily on those quarterly goals to prioritise my work as there was little else to impact the order in which we selected tasks to work on. </p>
+<p>It’s been a long while since that comment was made — so long, now, that I’d completely forgotten it until I saw that Tweet. I’m pleased that, though I’ve been working as a technical writer for over a decade, I’m still learning new things and developing new strategies for getting things done.</p>
